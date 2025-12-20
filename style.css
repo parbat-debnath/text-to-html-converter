@@ -1,0 +1,61 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+nav {
+    margin: 5vw;
+}
+nav header {
+    font-size: 30px;
+    font-weight: 600;
+}
+nav .subheading {
+    color: gray;
+}
+nav #html-logo {
+    color: rgb(255, 140, 0);
+    font-weight: 800;
+}
+
+.holder {
+    width: 100%;
+    display: flex;
+    box-sizing: border-box;
+    height: 50vh;
+}
+.holder textarea {
+    width: 100%;
+    padding: 5vw;
+    margin-left: 5vw;
+    resize: none;
+}
+.holder .result-holder {
+    width: 100%;
+    margin-right: 5vw;
+    padding: 5vw;
+    background-color: rgb(229, 229, 229);
+    overflow-y: scroll;
+    position: sticky;
+    top: 10vw;
+}
+.holder .result-holder #copyBtn {
+    padding: 7px;
+    background-color: #2a7cce;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    border: 1px solid rgb(0, 80, 109);
+    border-radius: 2px;
+    color: white;
+}
+.holder .result-holder #result {
+    font-family: monospace;
+}
+.holder .result-holder #result p {
+    margin: 10px;
+}
